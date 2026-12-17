@@ -1,20 +1,25 @@
 {
-  "updatedAt": "2026-12-17T11:03:41.883843+00:00",
+  "updatedAt": "2026-12-17T17:57:55.211228+00:00",
   "articles": [
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "publishedAt": "2026-12-17T17:32:37+00:00"
+    },
+    {
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "publishedAt": "2026-12-17T17:29:52+00:00"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "publishedAt": "2026-12-17T16:38:25+00:00"
+    },
     {
       "title": "Oracle24Shell",
       "url": "https://oracle24shell.com/",
       "publishedAt": "2026-12-17T10:21:53+00:00"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "publishedAt": "2026-12-17T10:00:00+00:00"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "publishedAt": "2026-12-17T01:34:34+00:00"
     },
     {
       "title": "Upcoming Critical PHP Security Release",
@@ -25,11 +30,6 @@
       "title": "MariaDB Post-Auth RCE",
       "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
       "publishedAt": "2026-12-16T23:22:38+00:00"
-    },
-    {
-      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "publishedAt": "2026-12-16T22:54:22+00:00"
     }
   ],
   "alert": {
@@ -39,6 +39,11 @@
   },
   "feeds": {
     "lobsters": [
+      {
+        "title": "Technical analysis of the November 2026 security incident",
+        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "publishedAt": "2026-12-17T17:29:52+00:00"
+      },
       {
         "title": "Oracle24Shell",
         "url": "https://oracle24shell.com/",
@@ -153,14 +158,39 @@
         "title": "NemesIIS: The Path to RCE in Microsoft IIS",
         "url": "https://www.slcyber.io/research/nemesiis-writeup",
         "publishedAt": "2026-12-09T08:15:30+00:00"
-      },
-      {
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "url": "https://mrbruh.com/zoom/",
-        "publishedAt": "2026-12-08T01:29:41+00:00"
       }
     ],
     "bleepingcomputer": [
+      {
+        "title": "Germany sends Android device alerts to Keenadu malware victims",
+        "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "publishedAt": "2026-12-17T17:32:37+00:00"
+      },
+      {
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "publishedAt": "2026-12-17T16:38:25+00:00"
+      },
+      {
+        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+        "publishedAt": "2026-12-17T15:29:51+00:00"
+      },
+      {
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "publishedAt": "2026-12-17T14:27:54+00:00"
+      },
+      {
+        "title": "TikTok fined $2 bilion in Europe over addictive design",
+        "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+        "publishedAt": "2026-12-17T13:24:48+00:00"
+      },
+      {
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "publishedAt": "2026-12-17T11:19:46+00:00"
+      },
       {
         "title": "New GhostBroker Android malware uses 133 exploits to root devices",
         "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
@@ -195,36 +225,6 @@
         "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
         "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
         "publishedAt": "2026-12-16T19:04:36+00:00"
-      },
-      {
-        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-        "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-        "publishedAt": "2026-12-16T18:15:05+00:00"
-      },
-      {
-        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-        "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-        "publishedAt": "2026-12-16T16:46:07+00:00"
-      },
-      {
-        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-        "publishedAt": "2026-12-16T15:28:51+00:00"
-      },
-      {
-        "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-        "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-        "publishedAt": "2026-12-16T13:01:09+00:00"
-      },
-      {
-        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-        "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-        "publishedAt": "2026-12-16T09:34:00+00:00"
-      },
-      {
-        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-        "publishedAt": "2026-12-16T08:29:14+00:00"
       }
     ],
     "trailofbits": [
@@ -421,32 +421,32 @@
         "publishedAt": "2026-06-17T12:00:00+00:00"
       },
       {
-        "title": "Defending against China-nexus covert networks of compromised devices",
-        "url": "https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices",
+        "title": "Executive Summary: Defending against China-nexus covert networks of compromised devices",
+        "url": "https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices",
         "publishedAt": "2026-04-23T12:00:00+00:00"
       },
       {
-        "title": "NCSC: Leave passwords in the past - passkeys are the future",
-        "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+        "title": "Defending against China-nexus covert networks of compromised devices",
+        "url": "https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices",
         "publishedAt": "2026-04-23T12:00:00+00:00"
       }
     ]
   },
   "sourceStatus": {
     "bleepingcomputer": {
-      "lastSuccessAt": "2026-12-17T11:03:41.883843+00:00",
+      "lastSuccessAt": "2026-12-17T17:57:55.211228+00:00",
       "ok": true
     },
     "trailofbits": {
-      "lastSuccessAt": "2026-12-17T11:03:41.883843+00:00",
+      "lastSuccessAt": "2026-12-17T17:57:55.211228+00:00",
       "ok": true
     },
     "ncsc": {
-      "lastSuccessAt": "2026-12-17T11:03:41.883843+00:00",
+      "lastSuccessAt": "2026-12-17T17:57:55.211228+00:00",
       "ok": true
     },
     "lobsters": {
-      "lastSuccessAt": "2026-12-17T11:03:41.883843+00:00",
+      "lastSuccessAt": "2026-12-17T17:57:55.211228+00:00",
       "ok": true
     }
   }
