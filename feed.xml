@@ -6,6 +6,45 @@
   <description>Cybersecurity articles in Turkish and English from the Gallipoli community.</description>
   <atom:link href="https://gallipoli.xyz/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>FristiLeaks 1.3 Writeup</title>
+    <link>https://gallipoli.xyz/blog/fristileaks/</link>
+    <guid isPermaLink="true">https://gallipoli.xyz/blog/fristileaks/</guid>
+    <description>VulnHub üzerindeki FristiLeaks 1.3 makinesinde web keşfi, komut çalıştırma ve yetki yükseltme adımlarının uygulamalı incelemesi.</description>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 GMT</pubDate>
+    <dc:creator>Burak Kıraç</dc:creator>
+    <dc:language>tr</dc:language>
+    <category>VulnHub</category>
+    <category>Write-up</category>
+    <category>Privilege Escalation</category>
+    <category>Linux</category>
+  </item>
+  <item>
+    <title>Görünmeyen Sunucuya Giden Yol: Port Forwarding, Tunneling ve Pivoting</title>
+    <link>https://gallipoli.xyz/blog/pivoting-tunneling-port-forwarding/</link>
+    <guid isPermaLink="true">https://gallipoli.xyz/blog/pivoting-tunneling-port-forwarding/</guid>
+    <description>IP, port ve paket mantığından başlayarak port forwarding, tunneling ve pivoting kavramlarının uygulamalı anlatımı.</description>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 GMT</pubDate>
+    <dc:creator>Burak Kıraç</dc:creator>
+    <dc:language>tr</dc:language>
+    <category>Networking</category>
+    <category>Pivoting</category>
+    <category>Tunneling</category>
+    <category>Port Forwarding</category>
+  </item>
+  <item>
+    <title>Gobuster ve DIRB: Web İçerik Keşfinden HTTP Yanıt Analizine</title>
+    <link>https://gallipoli.xyz/blog/gobuster-dirb-web-icerik-kesfi/</link>
+    <guid isPermaLink="true">https://gallipoli.xyz/blog/gobuster-dirb-web-icerik-kesfi/</guid>
+    <description>Gobuster ve DIRB araçlarının çalışma mantığını, wordlist kullanımını, HTTP yanıt analizini ve uygulamalı web içerik keşfini ele alan kapsamlı teknik rehber.</description>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+    <dc:creator>Yusuf Sercan İşci</dc:creator>
+    <dc:language>tr</dc:language>
+    <category>Gobuster</category>
+    <category>DIRB</category>
+    <category>Web Security</category>
+    <category>Content Discovery</category>
+  </item>
+  <item>
     <title>Agentic Security’ye Giriş ve OWASP Top 10 Agentic AI 2026</title>
     <link>https://gallipoli.xyz/blog/agentic-security-owasp-top-10-2026/</link>
     <guid isPermaLink="true">https://gallipoli.xyz/blog/agentic-security-owasp-top-10-2026/</guid>
@@ -358,40 +397,6 @@
     <category>quishing</category>
     <category>social-engineering</category>
     <category>beginner</category>
-  </item>
-  <item>
-    <title>LLM Nasıl Çalışır?</title>
-    <link>https://gallipoli.xyz/blog/llm-nasil-calisir/</link>
-    <guid isPermaLink="true">https://gallipoli.xyz/blog/llm-nasil-calisir/</guid>
-    <description>Büyük Dil Modellerinin (LLM) çalışma mantığı, mimarisi ve temel bileşenleri.</description>
-    <pubDate>Tue, 01 Sep 2026 10:51:49 GMT</pubDate>
-    <dc:creator>Sebahat Kuşcu</dc:creator>
-    <dc:language>tr</dc:language>
-    <category>Yapay Zeka</category>
-    <category>LLM</category>
-    <category>Machine Learning</category>
-  </item>
-  <item>
-    <title>Bulut Bilişim Güvenliği: Yapılandırma Hataları </title>
-    <link>https://gallipoli.xyz/blog/bulut-bilisim-yapilandirma-hatalari/</link>
-    <guid isPermaLink="true">https://gallipoli.xyz/blog/bulut-bilisim-yapilandirma-hatalari/</guid>
-    <description>Bulut ortamlarındaki en kritik yapılandırma hatalarını ve bunlardan korunma yolları.</description>
-    <pubDate>Sun, 30 Aug 2026 21:21:45 GMT</pubDate>
-    <dc:creator>Hiranur Gemalmaz</dc:creator>
-    <dc:language>tr</dc:language>
-    <category>bulut bilişim</category>
-    <category>AWS</category>
-  </item>
-  <item>
-    <title>Letter - TryHackMe Writeup</title>
-    <link>https://gallipoli.xyz/blog/letter-thm-osint-writeup/</link>
-    <guid isPermaLink="true">https://gallipoli.xyz/blog/letter-thm-osint-writeup/</guid>
-    <description>Bir zarftaki posta barkodundan başlayıp gazete küpürü ve tarihi arşiv kayıtlarına uzanan, beginner-friendly bir OSINT meydan okumasının adım adım çözümü.</description>
-    <pubDate>Sun, 30 Aug 2026 14:27:52 GMT</pubDate>
-    <dc:creator>Meryem şahin</dc:creator>
-    <dc:language>tr</dc:language>
-    <category>osint</category>
-    <category>tryhackme</category>
   </item>
 </channel>
 </rss>
