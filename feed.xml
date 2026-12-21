@@ -18,6 +18,19 @@
     <category>hackthebox</category>
   </item>
   <item>
+    <title>Red Team ≠ Pentest: Bir Red Team Operasyonu Nasıl Planlanır?</title>
+    <link>https://gallipoli.xyz/blog/red-team-pentest-farki/</link>
+    <guid isPermaLink="true">https://gallipoli.xyz/blog/red-team-pentest-farki/</guid>
+    <description>Bu yazıda pentest ile red team arasındaki farkı netleştiriyor; bir red team operasyonunun hedef belirlemeden angajman kurallarına, kontrol ekibinden raporlamaya kadar nasıl ilerlediğini inceliyoruz.</description>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+    <dc:creator>Kerem Gürel</dc:creator>
+    <dc:language>tr</dc:language>
+    <category>Red Team</category>
+    <category>Pentest</category>
+    <category>Metodoloji</category>
+    <category>Purple Team</category>
+  </item>
+  <item>
     <title>FristiLeaks 1.3 Writeup</title>
     <link>https://gallipoli.xyz/blog/fristileaks/</link>
     <guid isPermaLink="true">https://gallipoli.xyz/blog/fristileaks/</guid>
@@ -383,19 +396,6 @@
     <category>ss7</category>
     <category>ss7-attack</category>
     <category>vulnerability</category>
-  </item>
-  <item>
-    <title>SSRF Bulutta Neden Bu Kadar Tehlikeli?</title>
-    <link>https://gallipoli.xyz/blog/cloud-ssrf-metadata-risks/</link>
-    <guid isPermaLink="true">https://gallipoli.xyz/blog/cloud-ssrf-metadata-risks/</guid>
-    <description>Bulut ortamlarında SSRF zafiyetlerinin anatomisi, IMDS servisleri, credential sızdırma senaryoları ve savunma yöntemleri.</description>
-    <pubDate>Tue, 15 Sep 2026 07:04:41 GMT</pubDate>
-    <dc:creator>Meryem Şahin</dc:creator>
-    <dc:language>tr</dc:language>
-    <category>Siber Güvenlik</category>
-    <category>Cloud Security</category>
-    <category>SSRF</category>
-    <category>AWS</category>
   </item>
 </channel>
 </rss>
