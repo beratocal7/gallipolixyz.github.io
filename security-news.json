@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:23:50.854148+00:00",
+  "updatedAt": "2026-12-27T16:25:15.209733+00:00",
   "articles": [
     {
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -444,19 +444,19 @@
   },
   "sourceStatus": {
     "bleepingcomputer": {
-      "lastSuccessAt": "2026-12-27T16:23:50.854148+00:00",
+      "lastSuccessAt": "2026-12-27T16:25:15.209733+00:00",
       "ok": true
     },
     "trailofbits": {
-      "lastSuccessAt": "2026-12-27T16:23:50.854148+00:00",
+      "lastSuccessAt": "2026-12-27T16:25:15.209733+00:00",
       "ok": true
     },
     "ncsc": {
-      "lastSuccessAt": "2026-12-27T16:23:50.854148+00:00",
+      "lastSuccessAt": "2026-12-27T16:25:15.209733+00:00",
       "ok": true
     },
     "lobsters": {
-      "lastSuccessAt": "2026-12-27T16:23:50.854148+00:00",
+      "lastSuccessAt": "2026-12-27T16:25:15.209733+00:00",
       "ok": true
     }
   }
